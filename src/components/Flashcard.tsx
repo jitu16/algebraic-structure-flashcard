@@ -1,6 +1,7 @@
 /* src/components/Flashcard.tsx */
+
 import { useState } from 'react';
-import { toast } from 'react-hot-toast'; // NEW IMPORT
+import { toast } from 'react-hot-toast';
 import 'katex/dist/katex.min.css';
 import styles from './Flashcard.module.css';
 import type { StructureNode, Theorem, Axiom } from '../types';
